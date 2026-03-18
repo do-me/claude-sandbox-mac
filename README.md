@@ -7,7 +7,7 @@ Your project files are bind-mounted into the container — Claude can read and w
 ## What this does
 
 - Builds a lightweight Debian container image with Claude Code pre-installed
-- Launches Claude Code in `--dangerously-skip-permissions` mode inside the container — no permission prompts, no babysitting
+- Launches Claude Code in `--dangerously-skip-permissions` mode inside the container — no permission prompts (but note that claude might still ask for confirmation sometimes, so specify this in your prompt).
 - The container is **persistent** — auth tokens, installed tools, and caches survive between sessions
 - Your current directory is mounted at `/workspace` (read/write), so Claude works on your real files
 
